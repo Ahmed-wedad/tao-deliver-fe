@@ -38,3 +38,4 @@ export { default as bookletExportPlugin } from './export/bookletExport/plugin.js
 export { default as inlineCommentsPlugin } from './tools/inlineComments/plugin.js';
 export { default as preventDropToInputPlugin } from './tools/preventDropToInput/plugin.js';
 export { default as attachmentsPlugin } from './content/attachments/plugin.js';
+export { default as openproctorPlugin } from './openproctor/plugin.js';
