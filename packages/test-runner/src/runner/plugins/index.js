@@ -3,6 +3,12 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
+// Side-effect import to ensure the OpenProctor plugin is part of the rollup
+// module graph so @rollup/plugin-dynamic-import-vars includes it in the
+// generated plugin loader map (otherwise the runtime import of
+// ./runner/plugins/openproctor/plugin.js fails with "Unknown variable dynamic import").
+import './openproctor/plugin.js';
+
 export { default as titlePlugin } from './content/title/plugin.js';
 export { default as menuPanelPlugin } from './panel/menu/plugin.js';
 export { default as a11yMenuPanelPlugin } from './panel/a11y/plugin.js';

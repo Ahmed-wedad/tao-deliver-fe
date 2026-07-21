@@ -56,7 +56,8 @@
     "resize-observer-polyfill": "^1.5.1",
     "socket.io-client": "^4.5.4",
     "ua-parser-js": "^1.0.37",
-    "xpath-dom": "^0.2.2"
+    "xpath-dom": "^0.2.2",
+    "@openproctor/sdk": "file:/teamspace/studios/this_studio/openproctor/sdk"
   },
   "msw": {
     "workerDirectory": [

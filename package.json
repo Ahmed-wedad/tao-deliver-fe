@@ -68,6 +68,7 @@
   "devDependencies": {
     "@babel/core": "^7.26.0",
     "@babel/preset-env": "^7.26.0",
+    "@nodelib/fs.walk": "^3.0.1",
     "@oat-sa/browserslist-config-tao": "^1.0.1",
     "@oat-sa/e2e-runner": "^2.0.0",
     "@oat-sa/eslint-config-tao": "^2.0.1",
@@ -94,6 +95,7 @@
     "cross-env": "^7.0.3",
     "dotenv": "^16.3.1",
     "eslint": "^8.57.1",
+    "fast-glob": "^3.3.3",
     "gettext-parser": "^7.0.1",
     "identity-obj-proxy": "^3.0.0",
     "jest-fetch-mock": "^3.0.3",
@@ -145,6 +147,10 @@
     "@sveltejs/vite-plugin-svelte": {
       "svelte": "$svelte",
       "vite": "$vite"
-    }
-  }
+    },
+    "jquery": "2.2.4"
+  },
+  "workspaces": [
+    "packages/*"
+  ]
 }

@@ -3,6 +3,12 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-TAO-Commercial-License
 
+// Ensure the OpenProctor plugin is part of the rollup graph so that
+// @rollup/plugin-dynamic-import-vars emits a chunk + switch case for it.
+// Without this side-effect import the plugin file is never reachable from the
+// entry graph and the dynamic import throws "Unknown variable dynamic import".
+import './runner/plugins/openproctor/plugin.js';
+
 /**
  * Dynamically import any plugin belonging to this package
  *

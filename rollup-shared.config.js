@@ -63,7 +63,18 @@ export const compilingPlugins = [
     }),
     svg(),
     dynamicImportVariables({
-        exclude: ['**/node_modules/pdfjs-dist/**']
+        exclude: [
+            '**/node_modules/pdfjs-dist/**',
+            // The OpenProctor SDK and its ML deps use runtime (unanalyzable)
+            // dynamic imports (e.g. import(t.toString())) that @rollup/plugin-
+            // dynamic-import-vars cannot statically analyze. They are loaded
+            // lazily at runtime via import('@openproctor/sdk'), so they must
+            // be excluded from the plugin's transform.
+            '**/node_modules/@openproctor/**',
+            '**/node_modules/@mediapipe/**',
+            '**/node_modules/@tensorflow/**',
+            '**/openproctor/sdk/**'
+        ]
     }),
     production && terser(),
     buildReport &&

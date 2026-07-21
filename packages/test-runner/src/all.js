@@ -13,14 +13,16 @@ import {
     menuPanelPlugin,
     settingsPlugin,
     jumpMenuPlugin,
-    navigatorPlugin
+    navigatorPlugin,
+    openproctorPlugin
 } from './runner/plugins/index.js';
 const plugins = {
     titlePlugin,
     menuPanelPlugin,
     settingsPlugin,
     jumpMenuPlugin,
-    navigatorPlugin
+    navigatorPlugin,
+    openproctorPlugin
 };
 
 export { default as qtiTestRunner } from './runner/qti.js';
